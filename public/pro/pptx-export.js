@@ -13,7 +13,7 @@
   var PT = 0.75;            // 1px = 0.75pt
   var RASTER = 2;           // 圖片輸出倍率（清晰度）
   var FONT_CJK = 'Noto Sans TC';
-  var FILE_NAME = '練息場｜企業身心能量管理方案.pptx';
+  var FILE_NAME = document.body.getAttribute('data-pptx-name') || '練息場｜企業身心能量管理方案.pptx';
 
   /* ---------- 小工具 ---------- */
 
